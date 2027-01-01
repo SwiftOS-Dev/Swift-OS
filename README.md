@@ -6,14 +6,14 @@
 
 **An independently developed desktop operating system, engineered with Rust.**
 
-[![Version](https://img.shields.io/badge/VERSION-0.8.2-2563EB?style=for-the-badge)](https://github.com/ax1ron/Swift-OS/releases)
+[![Version](https://img.shields.io/badge/VERSION-0.8.2-2563EB?style=for-the-badge)](https://github.com/SwiftOS-Dev/Swift-OS/releases)
 ![Rust](https://img.shields.io/badge/POWERED_BY-RUST-E57324?style=for-the-badge&logo=rust&logoColor=white)
 ![Status](https://img.shields.io/badge/DEVELOPMENT-ACTIVE-22C55E?style=for-the-badge)
 
-[![Download](https://img.shields.io/badge/Download-Swift_OS-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ax1ron/Swift-OS/releases)
+[![Download](https://img.shields.io/badge/Download-Swift_OS-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SwiftOS-Dev/Swift-OS/releases)
 
-[![Stars](https://img.shields.io/github/stars/ax1ron/Swift-OS?style=flat-square&color=EAB308)](https://github.com/ax1ron/Swift-OS/stargazers)
-[![Issues](https://img.shields.io/github/issues/ax1ron/Swift-OS?style=flat-square&color=2563EB)](https://github.com/ax1ron/Swift-OS/issues)
+[![Stars](https://img.shields.io/github/stars/SwiftOS-Dev/Swift-OS?style=flat-square&color=EAB308)](https://github.com/SwiftOS-Dev/Swift-OS/stargazers)
+[![Issues](https://img.shields.io/github/issues/SwiftOS-Dev/Swift-OS?style=flat-square&color=2563EB)](https://github.com/SwiftOS-Dev/Swift-OS/issues)
 ![Platform](https://img.shields.io/badge/Platform-x86__64-6366F1?style=flat-square)
 [![License](https://img.shields.io/badge/License-SOSL_1.0-64748B?style=flat-square)](LICENSE)
 ![Source Available](https://img.shields.io/badge/Source-Available-0EA5E9?style=flat-square)
@@ -392,9 +392,9 @@ Swift OS remains under active development and has not completed a comprehensive 
 
 Discover the latest available release and become part of the development journey.
 
-[![Download Swift OS](https://img.shields.io/badge/DOWNLOAD-SWIFT_OS-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ax1ron/Swift-OS/releases)
+[![Download Swift OS](https://img.shields.io/badge/DOWNLOAD-SWIFT_OS-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SwiftOS-Dev/Swift-OS/releases)
 
-[Release Notes](https://github.com/ax1ron/Swift-OS/releases) • [Report an Issue](https://github.com/ax1ron/Swift-OS/issues)
+[Release Notes](https://github.com/SwiftOS-Dev/Swift-OS/releases) • [Report an Issue](https://github.com/SwiftOS-Dev/Swift-OS/issues)
 
 **Free for personal, non-commercial use under the Swift OS License.**
 
@@ -523,7 +523,7 @@ You can support Swift OS by:
 
 <div align="center">
 
-[![Star Swift OS](https://img.shields.io/badge/STAR-SWIFT_OS-EAB308?style=for-the-badge&logo=github)](https://github.com/ax1ron/Swift-OS)
+[![Star Swift OS](https://img.shields.io/badge/STAR-SWIFT_OS-EAB308?style=for-the-badge&logo=github)](https://github.com/SwiftOS-Dev/Swift-OS)
 
 </div>
 
@@ -562,7 +562,7 @@ Always maintain backups of important data before installing or testing the opera
 
 **Built for speed. Designed for simplicity. Engineered with Rust.**
 
-[Official Repository](https://github.com/ax1ron/Swift-OS) • [Downloads](https://github.com/ax1ron/Swift-OS/releases) • [Issues](https://github.com/ax1ron/Swift-OS/issues)
+[Official Repository](https://github.com/SwiftOS-Dev/Swift-OS) • [Downloads](https://github.com/SwiftOS-Dev/Swift-OS/releases) • [Issues](https://github.com/SwiftOS-Dev/Swift-OS/issues)
 
 Copyright © 2027 ax1ron & zarv3n.
 

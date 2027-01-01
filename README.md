@@ -12,7 +12,7 @@
 
 [![Download](https://img.shields.io/badge/Download-Swift_OS-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SwiftOS-Dev/Swift-OS/releases)
 
-[![Stars](https://img.shields.io/github/stars/SwiftOS-Dev/Swift-OS?style=flat-square&color=EAB308)](https://github.com/SwiftOS-Dev/Swift-OS/stargazers)
+[![Stars](https://img.shields.io/github/stars/SwiftOS-Dev/Swift-OS?style=flat-square&color=EAB308&logo=github&cacheSeconds=300)](https://github.com/SwiftOS-Dev/Swift-OS/stargazers)
 [![Issues](https://img.shields.io/github/issues/SwiftOS-Dev/Swift-OS?style=flat-square&color=2563EB)](https://github.com/SwiftOS-Dev/Swift-OS/issues)
 ![Platform](https://img.shields.io/badge/Platform-x86__64-6366F1?style=flat-square)
 [![License](https://img.shields.io/badge/License-SOSL_1.0-64748B?style=flat-square)](LICENSE)

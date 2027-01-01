@@ -18,7 +18,7 @@
 [![License](https://img.shields.io/badge/License-SOSL_1.0-64748B?style=flat-square)](LICENSE)
 ![Source Available](https://img.shields.io/badge/Source-Available-0EA5E9?style=flat-square)
 
-[Discover](#discover-swift-os) • [Features](#features) • [Performance](#performance) • [Installation](#installation) • [Roadmap](#roadmap)
+[Discover](#discover-swift-os) • [Features](#features) • [Performance](#performance) • [Installation](#installation)
 
 </div>
 
@@ -462,23 +462,6 @@ Current priorities:
 - [ ] Security auditing
 - [ ] Native application improvements
 - [ ] Public beta preparation
-
-## Roadmap
-
-```mermaid
-flowchart LR
-    A["v0.8.2<br/>Current Development"] --> B["v0.8.x<br/>Refinement"]
-    B --> C["v0.9<br/>Public Beta"]
-    C --> D["v0.9.5<br/>Release Candidate"]
-    D --> E["v1.0<br/>Stable Release"]
-
-    style A fill:#2563EB,stroke:#60A5FA,color:#FFFFFF
-    style B fill:#1E293B,stroke:#64748B,color:#FFFFFF
-    style C fill:#1E293B,stroke:#64748B,color:#FFFFFF
-    style D fill:#1E293B,stroke:#64748B,color:#FFFFFF
-    style E fill:#166534,stroke:#22C55E,color:#FFFFFF
-```
-The roadmap is subject to change based on development progress and testing results.
 
 ## Our Engineering Decisions
 
